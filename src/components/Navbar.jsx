@@ -115,7 +115,7 @@ function Navbar() {
               <Link
                 key={item.name}
                 to={item.path}
-                className="text-[#b5b5b5] hover:text-[#ff4b4b] text-[20px] max-md:text-[18px] font-normal whitespace-nowrap transition-colors duration-200"
+                className="text-[#b5b5b5] hover:text-[#ff4b4b] text-[18px] max-md:text-[16px] font-normal whitespace-nowrap transition-colors duration-200"
               >
                 {item.name}
               </Link>
